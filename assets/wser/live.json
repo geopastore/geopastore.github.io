@@ -1,88 +1,88 @@
 {
   "lottery_year": 2027,
   "source_url": "https://www.wser.org/lottery2027.html",
-  "wser_last_updated": "11-28-2026 7:08:19 AM",
-  "computed_at_utc": "2026-11-28T16:52:36+00:00",
-  "total_entrants": 11688,
-  "total_tickets": 119802,
+  "wser_last_updated": "11-28-2026 12:18:46 PM",
+  "computed_at_utc": "2026-11-28T23:39:57+00:00",
+  "total_entrants": 11633,
+  "total_tickets": 119578,
   "draw_size": 290,
   "simulations": 20000,
   "rows": [
     {
       "tickets": 1,
-      "entrants": 4276,
-      "total": 4276,
-      "probability": 0.002773,
-      "expected_selected": 11.86
+      "entrants": 4252,
+      "total": 4252,
+      "probability": 0.002787,
+      "expected_selected": 11.85
     },
     {
       "tickets": 2,
-      "entrants": 2575,
-      "total": 5150,
-      "probability": 0.005524,
-      "expected_selected": 14.22
+      "entrants": 2559,
+      "total": 5118,
+      "probability": 0.00554,
+      "expected_selected": 14.18
     },
     {
       "tickets": 4,
-      "entrants": 1708,
-      "total": 6832,
-      "probability": 0.011026,
-      "expected_selected": 18.83
+      "entrants": 1702,
+      "total": 6808,
+      "probability": 0.011051,
+      "expected_selected": 18.81
     },
     {
       "tickets": 8,
-      "entrants": 1273,
-      "total": 10184,
-      "probability": 0.021914,
-      "expected_selected": 27.9
+      "entrants": 1267,
+      "total": 10136,
+      "probability": 0.021968,
+      "expected_selected": 27.83
     },
     {
       "tickets": 16,
-      "entrants": 825,
-      "total": 13200,
-      "probability": 0.04337,
-      "expected_selected": 35.78
+      "entrants": 823,
+      "total": 13168,
+      "probability": 0.043464,
+      "expected_selected": 35.77
     },
     {
       "tickets": 32,
       "entrants": 525,
       "total": 16800,
-      "probability": 0.084861,
-      "expected_selected": 44.55
+      "probability": 0.084812,
+      "expected_selected": 44.53
     },
     {
       "tickets": 64,
-      "entrants": 268,
-      "total": 17152,
-      "probability": 0.162629,
-      "expected_selected": 43.58
+      "entrants": 267,
+      "total": 17088,
+      "probability": 0.163084,
+      "expected_selected": 43.54
     },
     {
       "tickets": 128,
       "entrants": 153,
       "total": 19584,
-      "probability": 0.298607,
-      "expected_selected": 45.69
+      "probability": 0.299145,
+      "expected_selected": 45.77
     },
     {
       "tickets": 256,
       "entrants": 68,
       "total": 17408,
-      "probability": 0.507474,
-      "expected_selected": 34.51
+      "probability": 0.509237,
+      "expected_selected": 34.63
     },
     {
       "tickets": 512,
       "entrants": 16,
       "total": 8192,
-      "probability": 0.758413,
-      "expected_selected": 12.13
+      "probability": 0.759363,
+      "expected_selected": 12.15
     },
     {
       "tickets": 1024,
       "entrants": 1,
       "total": 1024,
-      "probability": 0.9427,
+      "probability": 0.9435,
       "expected_selected": 0.94
     }
   ]
