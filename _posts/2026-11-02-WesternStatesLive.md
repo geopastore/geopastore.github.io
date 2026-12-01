@@ -4,7 +4,7 @@ title: "Western States 2027 lottery: following the odds, and auditing the draws"
 date: 2026-11-02 10:00:00 -0000
 image: /assets/images/WSER_cougar.png
 ---
-*In November this page followed the 2027 Western States lottery live, recomputing the odds every time WSER updated its list of applicants. Registration has now closed, so here is the final picture for the draw on 5 December, and a closer look at how the real draws have behaved since 2014. Spoiler: the hat looks fair. Only 2024 shows a small hiccup, and no, it was not the Trump administration.*<!--more-->
+*In November this page followed the 2027 Western States lottery live, recomputing the odds every time WSER updated its list of applicants. Registration has now closed, so here is the final picture for the draw on 5 December, and a closer look at how the real draws have behaved since 2014. Spoiler: the hat looks fair. Only 2024 shows a small hiccup.*<!--more-->
 
 <style>
 .wser-live{--wl-muted:rgba(110,124,116,1);--wl-rule:rgba(120,135,125,.35);--wl-head:rgba(120,135,125,.12);--wl-hi:rgba(214,160,40,.18);margin:1.2rem 0}
@@ -42,7 +42,7 @@ image: /assets/images/WSER_cougar.png
   <ul>
     <li><strong>The model holds up.</strong> Ticket class by ticket class, the real draws land where a fair lottery should put them.</li>
     <li><strong>No country is favoured.</strong> Over five years the United States got 901 lottery places against 905 expected.</li>
-    <li><strong>Only 2024 stands out a little</strong>, mostly because Japan got 11 places instead of about 4. More on that, and on the Trump administration, at the end.</li>
+    <li><strong>Only 2024 stands out a little</strong>, mostly because Japan got 11 places instead of about 4.</li>
     <li><strong>Black Canyon 100 km</strong> is the most common qualifier; for Italians it is Lavaredo.</li>
   </ul>
 
@@ -155,7 +155,7 @@ image: /assets/images/WSER_cougar.png
     Put everything together and the Western States lottery behaves like a well-shaken hat. From 2014 to 2026 no year fails the ticket test, the wait list follows its rules, and no country gets more than its share over time. Apart from 2019, borderline by ticket count in the cruder start-list test, the only year that shows anything at all is <strong>2024</strong>: by ticket count it is borderline (p = 0.07, with three classes slightly outside the usual range), and by country it is the one clear outlier, because Japan got 11 lottery places for 3.6 expected (about 1 draw in 1,000 does that).
   </p>
   <p>
-    Was it the Trump administration, then? Unlikely, for two reasons. The 2024 lottery was drawn on 2 December 2023, more than a year before he took office again. And if anyone wanted to rig a lottery, Japan would be an odd choice. More seriously, the eleven Japanese picks are spread across the whole draw (positions 13 to 230) and hold anything from 1 to 64 tickets, so there is no sign of a mechanical glitch such as a block of names coming out together. With about 40 country-years tested, one result this extreme turns up by chance roughly 8% of the time. Surprising, yes; suspicious, no. Next check: 5 December.
+   The eleven Japanese picks are spread across the whole draw (positions 13 to 230) and hold anything from 1 to 64 tickets, so there is no sign of a mechanical glitch such as a block of names coming out together. With about 40 country-years tested, one result this extreme turns up by chance roughly 8% of the time. Surprising, yes; suspicious, no. Next check: 5 December.
   </p>
 
   <h2>How the drawn runners were found</h2>
